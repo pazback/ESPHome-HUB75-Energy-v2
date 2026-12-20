@@ -1,3 +1,5 @@
+ACHTUNG! NICHT UPDATEN AUF 2026.12.1. Das display bleibt Schwarz siehe: https://github.com/esphome/esphome/issues/24472
+
 # ESPHome-HUB75-Energy-v2
 
 **Die nächste Generation des [ESP32-HUB75-Display](https://github.com/pazback/ESP32-HUB75-Display) Projekts.**
